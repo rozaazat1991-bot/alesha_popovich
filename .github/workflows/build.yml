@@ -1,4 +1,4 @@
-name: Build Art of War APK
+name: Build alesha_popovich APK
 
 on:
   push:
@@ -52,7 +52,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: art-of-war-apk
+          name: alesha_popovich-apk
           path: bin/*.apk
 
           
