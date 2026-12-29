@@ -1,4 +1,4 @@
-name: Build Art of War EXE
+name: Build alesha_popovich EXE
 
 on:
   push:
@@ -34,7 +34,7 @@ jobs:
       - name: Upload EXE artifact
         uses: actions/upload-artifact@v4
         with:
-          name: art-of-war-exe-win7
+          name: alesha_popovich-exe-win7
           path: dist/*.exe
 
           
